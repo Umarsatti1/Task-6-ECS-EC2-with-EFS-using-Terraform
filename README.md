@@ -91,7 +91,6 @@ This project demonstrates deploying an **Nginx web server** on **ECS (EC2 launch
   - EC2 launch type.
   - Container: Nginx.
   - Mounts EFS volume to `/usr/share/nginx/html`.
-  - Optional Health check: `curl -f http://localhost/ || exit 1`
 
 ### ECS Module (`modules/ecs`)
 - Creates ECS cluster and EC2 launch type service.
@@ -109,7 +108,6 @@ This project demonstrates deploying an **Nginx web server** on **ECS (EC2 launch
 - Creates Application Load Balancer.
 - Listener on HTTP port 80.
 - Target group type: IP.
-- Health check path: `/` with 200 response expected.
 
 ### Docker Setup
 - **Dockerfile**:
